@@ -96,26 +96,12 @@
 
 ```text
 ecommerce-funnel-cohort-analysis/
-│
 ├── README.md
 ├── project_funnel_cohorts.ipynb
 ├── requirements.txt
 ├── .gitignore
-│
 ├── sql/
-│   └── SQL-запросы проекта
-│
 ├── images/
-│   ├── 01_cart_regimes.png
-│   ├── 02_buyers_without_cart.png
-│   ├── 03_category_conversion.png
-│   ├── 04_time_to_purchase.png
-│   ├── 05_cohorts.png
-│   ├── 06_overview.png
-│   ├── 07_funnel_categories.png
-│   ├── 08_cohorts_retention.png
-│   └── 09_segmentation_revenue.png
-│
 └── powerbi/
     └── ecommerce_dashboard.pbix
 ```
